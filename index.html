@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Using APIs - Fetch vs Axios</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        button {
+            padding: 12px 24px;
+            margin: 10px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        #fetch-btn {
+            background-color: darkslateblue;
+            color: beige;
+        }
+
+        #axios-btn {
+            background-color: cadetblue;
+            color: chocolate;
+        }
+
+        #data-container {
+            margin-top: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .character-card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 12px;
+            width: 150px;
+            text-align: center;
+        }
+
+        .character-card img {
+            width: 100%;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Characters from Rick & Morty</h1>
+    <button id="fetch-btn">Obtain with fetch</button>
+    <button id="axios-btn">Obtain with axios</button>
+    <div id="data-container"></div>
+
+    <!-- Axios desde CDN (DEBE ir antes de tu app.js) -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
